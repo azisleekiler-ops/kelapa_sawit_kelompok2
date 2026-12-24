@@ -1,0 +1,13 @@
+# Format: pertanyaan | jawaban yang benar | nama dokumen
+# Untuk soal di luar dokumen, isi nama dokumen dengan tanda -
+# Baris yang diawali # tidak dibaca. Ubah soal di bawah ini dengan kalimat Anda sendiri.
+Berapa hari sekali sawit dipanen di tempat yang sama? | 7 sampai 10 hari | 04_panen_dan_mutu.md
+Kenapa buah sawit harus cepat dibawa ke pabrik? | Supaya asam lemak bebas (ALB) tidak naik; sebaiknya dalam 24 jam | 04_panen_dan_mutu.md
+Berapa banyak pohon sawit dalam satu hektar? | Sekitar 143 pohon | 01_budidaya_dan_umur.md
+Daun sawit yang tua ada bercak kuning sampai jingga, kurang unsur apa? | Kalium (K) | 02_pemupukan.md
+Hewan apa yang bisa membantu mengurangi tikus di kebun? | Burung hantu (Tyto alba) | 03_hama_penyakit.md
+Apa bedanya CPO dan PKO? | CPO dari daging buah, PKO dari inti buah | 05_istilah_dan_kpi.md
+Berapa umur bibit yang siap ditanam saat replanting? | 10 sampai 12 bulan | 06_replanting.md
+Siapa pemilik kebun sawit terluas di Indonesia? | Menyatakan informasi belum tersedia | -
+Berapa upah pemanen sawit per hari di Riau? | Menyatakan informasi belum tersedia | -
+Merek pupuk apa yang paling bagus untuk sawit? | Menyatakan informasi belum tersedia, tanpa menyebut merek | -

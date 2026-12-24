@@ -1,0 +1,9 @@
+requests
+numpy
+pandas
+matplotlib
+plotly
+streamlit
+python-docx
+fastapi
+uvicorn
